@@ -1,7 +1,6 @@
 # Nablarch AI生成コード品質ゲート・自動生成ツール構築計画
 
 > **作成日**: 2026-01-31
-> **タスクID**: subtask_004 (parent: cmd_001)
 > **プロジェクト**: nablarch_strategy
 > **ペルソナ**: DevSecOps・QAエンジニア
 

@@ -15,7 +15,7 @@ TIS社のJavaフレームワーク「Nablarch」に対して、AIコーディン
 
 ## 成果物一覧
 
-### 計画文書（cmd_001）
+### 計画文書
 
 | 番号 | ファイル | 概要 |
 |------|---------|------|
@@ -24,9 +24,9 @@ TIS社のJavaフレームワーク「Nablarch」に対して、AIコーディン
 | O-003 | [output/O-003_nablarch_handler_queue_tool_plan.md](output/O-003_nablarch_handler_queue_tool_plan.md) | ハンドラキュー自動設計ツール計画。入出力フォーマット、制約エンジン設計 |
 | O-004 | [output/O-004_nablarch_quality_gate_plan.md](output/O-004_nablarch_quality_gate_plan.md) | AI品質ゲート計画。SpotBugsプラグイン拡張、Excelテスト自動生成、CI/CD統合 |
 
-### ナレッジベース（cmd_007）
+### ナレッジベース
 
-6足軽並列出撃による網羅的情報収集。合計264KB。
+6並列のAIリサーチエージェントによる網羅的情報収集。合計264KB。
 
 | 番号 | ファイル | サイズ | 概要 |
 |------|---------|--------|------|
@@ -37,35 +37,35 @@ TIS社のJavaフレームワーク「Nablarch」に対して、AIコーディン
 | O-009 | [output/O-009_nablarch_kb_fintan.md](output/O-009_nablarch_kb_fintan.md) | 31KB | Fintanコンテンツ25+ページ。テスト観点カタログ、AI自動化事例、ライセンス |
 | O-010 | [output/O-010_nablarch_kb_community.md](output/O-010_nablarch_kb_community.md) | 25KB | コミュニティ分析。Qiita14記事、GitHub Stars42、Spring比較、CVE記録 |
 
-### 調査レポート（cmd_011, cmd_013, cmd_015）
+### 調査レポート
 
 | 番号 | ファイル | 行数 | 概要 |
 |------|---------|------|------|
-| O-022 | [output/O-022_nablarch_mcp_feasibility_study.md](output/O-022_nablarch_mcp_feasibility_study.md) | 446行 | MCPサーバーのNablarch実装可能性調査。結論: 条件付き可能だがSpring Boot確定（cmd_016） |
+| O-022 | [output/O-022_nablarch_mcp_feasibility_study.md](output/O-022_nablarch_mcp_feasibility_study.md) | 446行 | MCPサーバーのNablarch実装可能性調査。結論: 条件付き可能だがSpring Boot確定 |
 | O-023 | [output/O-023_nablarch_rag_mcp_analysis.md](output/O-023_nablarch_rag_mcp_analysis.md) | 1190行 | RAGとMCPの関連性分析。7ユースケース、フロー図20枚以上、3パターン比較 |
 | O-024 | [output/O-024_nablarch_batch_training.md](output/O-024_nablarch_batch_training.md) | 926行 | Nablarchバッチエンジニア育成学習計画。4レベルロードマップ、9ステップ、URL19件検証済み |
 
-### スキル定義（cmd_002, cmd_008, cmd_009, cmd_018）
+### スキル定義
 
-Claudeエージェントが再利用可能なタスク実行パターンを定義したスキルファイル。
+Claudeエージェントが再利用可能なタスク実行パターンを定義したスキルファイル。スキル本体は非公開の管理リポジトリへ移設済み。
 
-| 番号 | スキル名 | 行数 | 概要 |
-|------|----------|------|------|
-| O-011 | [shogun-framework-mcp-server-planner](skills/shogun-framework-mcp-server-planner/) | — | 任意FW向けMCPサーバー構築計画の策定 |
-| O-012 | [shogun-rag-system-planner](skills/shogun-rag-system-planner/) | — | 任意技術のRAGシステム構築計画の策定 |
-| O-013 | [shogun-nablarch-handler-queue-designer](skills/shogun-nablarch-handler-queue-designer/) | — | Nablarchハンドラキュー自動設計 |
-| O-014 | [shogun-nablarch-quality-gate-setup](skills/shogun-nablarch-quality-gate-setup/) | — | Nablarch品質ゲートCI/CDセットアップ |
-| O-015 | [shogun-fintan-content-scraper](skills/shogun-fintan-content-scraper/) | — | Fintan等ナレッジサイトのコンテンツ網羅収集・Markdown化 |
-| O-016 | [shogun-community-research-report](skills/shogun-community-research-report/) | 739行 | 技術FW/ツールのコミュニティ情報を体系的に調査・レポート化 |
-| O-017 | [shogun-nablarch-architecture-explorer](skills/shogun-nablarch-architecture-explorer/) | 823行 | Nablarch公式ドキュメント・GitHub・Javadocから技術情報収集 |
-| O-018 | [shogun-kb-builder](skills/shogun-kb-builder/) | 914行 | 技術ナレッジベース構築の調査・文書化パターン |
-| O-026 | [shogun-project-scaffold](skills/shogun-project-scaffold/) | 1135行 | 5言語対応プロジェクトスケルトン自動生成（S-003、S-001+S-002統合） |
-| O-027 | [shogun-framework-knowledge-builder](skills/shogun-framework-knowledge-builder/) | 1091行 | FW技術ナレッジベース包括構築（S-012、S-006+S-007+S-008+S-009統合） |
+| 番号 | スキル | 概要 |
+|------|--------|------|
+| O-011 | フレームワークMCPサーバー計画 | 任意FW向けMCPサーバー構築計画の策定 |
+| O-012 | RAGシステム計画 | 任意技術のRAGシステム構築計画の策定 |
+| O-013 | Nablarchハンドラキュー設計 | Nablarchハンドラキュー自動設計 |
+| O-014 | Nablarch品質ゲート導入 | Nablarch品質ゲートCI/CDセットアップ |
+| O-015 | ナレッジサイト収集 | Fintan等ナレッジサイトのコンテンツ網羅収集・Markdown化 |
+| O-016 | コミュニティ調査レポート | 技術FW/ツールのコミュニティ情報を体系的に調査・レポート化 |
+| O-017 | Nablarchアーキテクチャ調査 | Nablarch公式ドキュメント・GitHub・Javadocから技術情報収集 |
+| O-018 | ナレッジベース構築 | 技術ナレッジベース構築の調査・文書化パターン |
+| O-026 | プロジェクトスキャフォールド | 5言語対応プロジェクトスケルトン自動生成（S-003、S-001+S-002統合） |
+| O-027 | FWナレッジベース包括構築 | FW技術ナレッジベース包括構築（S-012、S-006+S-007+S-008+S-009統合） |
 
 ## 運用ルール
 
 1. **調査タスク完了時**: O-XXXファイルをこのリポジトリにコミット → プッシュ → PR作成
-2. **スキル化承認時**: スキルをこのリポジトリ内のskills/に作成 → プッシュ → PR作成
+2. **スキル化承認時**: スキルは非公開の管理リポジトリに作成・管理
 3. **README更新**: 新しい成果物追加時にこのREADME.mdに説明を追記
 4. **PR**: タイトル・本文は日本語で記述
 

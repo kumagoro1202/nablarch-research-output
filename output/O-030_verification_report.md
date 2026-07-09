@@ -292,4 +292,4 @@ O-030レポートは全体として**高い技術的正確性**を持ってい�
 
 ## 検証者
 
-Claude Code（Claude Opus 4.6）/ ashigaru5
+Claude Code（Claude Opus 4.6）
