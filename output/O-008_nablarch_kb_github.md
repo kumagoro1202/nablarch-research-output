@@ -1,7 +1,6 @@
 # Nablarch GitHub Organization 網羅的調査レポート
 
 > **調査日**: 2026-02-01
-> **タスクID**: subtask_018 / parent: cmd_007
 > **データソース**: gh CLI + GitHub REST API + Web検索
 
 ---

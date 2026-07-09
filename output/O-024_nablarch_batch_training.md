@@ -1,9 +1,8 @@
 # Nablarchバッチエンジニア育成 学習計画
 
 > **作成日**: 2026-02-02
-> **タスクID**: subtask_033 (cmd_015)
 > **プロジェクト**: nablarch_strategy
-> **作成者**: ashigaru1
+> **作成者**: AIリサーチエージェント
 > **参照KB**: O-005（公式ドキュメント）、O-006（アーキテクチャ詳細）、O-007（開発標準・テスティングFW）
 
 ---
@@ -923,4 +922,4 @@ class MyBatchActionRequestTest {
 
 ---
 
-*本レポートはashigaru1がsubtask_033 (cmd_015)として作成。O-005/O-006/O-007の既存KB、公式ドキュメント（URL検証済み）、GitHubサンプルプロジェクトを参照。全URLは2026-02-02時点でWebFetch/WebSearchにて検証済み。Xenlon関連情報は含まない。*
+*本レポートはAIリサーチエージェントが作成。O-005/O-006/O-007の既存KB、公式ドキュメント（URL検証済み）、GitHubサンプルプロジェクトを参照。全URLは2026-02-02時点でWebFetch/WebSearchにて検証済み。Xenlon関連情報は含まない。*

@@ -1,8 +1,7 @@
 # RAGとMCPの関連性分析 — Nablarchユースケース分析レポート
 
 > **作成日**: 2026-02-01
-> **タスクID**: subtask_028 (parent: cmd_013)
-> **作成者**: ashigaru8（戦略アナリスト / ソリューションアーキテクト ペルソナ）
+> **作成者**: AIリサーチエージェント（戦略アナリスト / ソリューションアーキテクト ペルソナ）
 > **プロジェクト**: nablarch_strategy
 > **ステータス**: 完了
 
@@ -1171,7 +1170,7 @@ Phase 4: 高度化・エンタープライズ対応
 
 | リソース | パス | 概要 |
 |---------|------|------|
-| MCP実装可能性調査 | output/O-022_nablarch_mcp_feasibility_study.md | Nablarch上でのMCPサーバー実装可能性（ashigaru8作成） |
+| MCP実装可能性調査 | output/O-022_nablarch_mcp_feasibility_study.md | Nablarch上でのMCPサーバー実装可能性（AIリサーチエージェント作成） |
 | MCPサーバー構築計画 | output/O-001_nablarch_mcp_server_plan.md | Spring Boot + MCP Java SDKによる構築計画 |
 | RAGシステム構築計画 | output/O-002_nablarch_rag_system_plan.md | Nablarch知識ベースのRAGシステム詳細設計 |
 | Nablarch公式ドキュメント情報 | output/O-005_nablarch_kb_official_docs.md | ドキュメント体系の分析 |

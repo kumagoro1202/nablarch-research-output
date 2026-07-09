@@ -1,7 +1,7 @@
 # Nablarch MCP Server — WBS（Work Breakdown Structure）
 
 > **作成日**: 2026-02-02
-> **作成者**: ashigaru8（subtask_037 / cmd_023 Part3）
+> **作成者**: AIリサーチエージェント
 > **ステータス**: 計画段階
 > **根拠文書**: architecture.md, use-cases.md, overview.md, ADR-001
 
