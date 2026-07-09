@@ -15,7 +15,7 @@ TIS社のJavaフレームワーク「Nablarch」に対して、AIコーディン
 
 ## 成果物一覧
 
-### 計画文書（cmd_001）
+### 計画文書
 
 | 番号 | ファイル | 概要 |
 |------|---------|------|
@@ -24,7 +24,7 @@ TIS社のJavaフレームワーク「Nablarch」に対して、AIコーディン
 | O-003 | [output/O-003_nablarch_handler_queue_tool_plan.md](output/O-003_nablarch_handler_queue_tool_plan.md) | ハンドラキュー自動設計ツール計画。入出力フォーマット、制約エンジン設計 |
 | O-004 | [output/O-004_nablarch_quality_gate_plan.md](output/O-004_nablarch_quality_gate_plan.md) | AI品質ゲート計画。SpotBugsプラグイン拡張、Excelテスト自動生成、CI/CD統合 |
 
-### ナレッジベース（cmd_007）
+### ナレッジベース
 
 6エージェント並列調査による網羅的情報収集。合計264KB。
 
@@ -37,11 +37,11 @@ TIS社のJavaフレームワーク「Nablarch」に対して、AIコーディン
 | O-009 | [output/O-009_nablarch_kb_fintan.md](output/O-009_nablarch_kb_fintan.md) | 31KB | Fintanコンテンツ25+ページ。テスト観点カタログ、AI自動化事例、ライセンス |
 | O-010 | [output/O-010_nablarch_kb_community.md](output/O-010_nablarch_kb_community.md) | 25KB | コミュニティ分析。Qiita14記事、GitHub Stars42、Spring比較、CVE記録 |
 
-### 調査レポート（cmd_011, cmd_013, cmd_015）
+### 調査レポート
 
 | 番号 | ファイル | 行数 | 概要 |
 |------|---------|------|------|
-| O-022 | [output/O-022_nablarch_mcp_feasibility_study.md](output/O-022_nablarch_mcp_feasibility_study.md) | 446行 | MCPサーバーのNablarch実装可能性調査。結論: 条件付き可能だがSpring Boot確定（cmd_016） |
+| O-022 | [output/O-022_nablarch_mcp_feasibility_study.md](output/O-022_nablarch_mcp_feasibility_study.md) | 446行 | MCPサーバーのNablarch実装可能性調査。結論: 条件付き可能だがSpring Boot確定 |
 | O-023 | [output/O-023_nablarch_rag_mcp_analysis.md](output/O-023_nablarch_rag_mcp_analysis.md) | 1190行 | RAGとMCPの関連性分析。7ユースケース、フロー図20枚以上、3パターン比較 |
 | O-024 | [output/O-024_nablarch_batch_training.md](output/O-024_nablarch_batch_training.md) | 926行 | Nablarchバッチエンジニア育成学習計画。4レベルロードマップ、9ステップ、URL19件検証済み |
 
