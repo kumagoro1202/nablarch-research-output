@@ -1,0 +1,25 @@
+# False Positive 除外リスト
+# このファイルの変更はPRを通すこと（直接mainコミット禁止）
+# 変更理由をコメントで明記すること
+
+# GitHub Actions / Git関連のメールアドレス（技術用途）
+noreply@anthropic.com
+noreply@github.com
+actions@github.com
+users.noreply.github.com
+
+# 技術文書頻出語「仕様」「同様」「多様」（基本仕様・以下同様・多種多様 等）が
+# 人名+敬称パターン（〜様）に誤検知されるため除外
+# （本リポジトリは技術調査レポート主体でこれらが多数出現する）
+仕様
+同様
+多様
+
+# コード例・テストコード内のダミーメールアドレス（RFC 2606 予約ドメイン）
+example\.com
+
+# リポジトリ名・スキル名としての正規参照（org-shogun 由来の固有名詞）
+# ※このシステム自体の設計を扱う内部ドキュメントを公開しない限り、原則ここは増やさない
+org-shogun
+shogun-hearing-to-decision-package
+shogun-project-status-analyzer
