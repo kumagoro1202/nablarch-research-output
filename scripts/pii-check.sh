@@ -112,6 +112,24 @@ if [ "$1" = "--self-test" ]; then
   exit 0
 fi
 
+# リポジトリ全体走査モード（--scan-repo [pathspec...]）: ignored パス走査漏れの盲点対策。
+#   `git ls-files '*.md'` 単独は「追跡ファイルのみ」を列挙するため、.gitignore で
+#   ignored なパス配下や未追跡ファイルが走査対象から外れ、そこに残る混入を偽陰性で
+#   見逃す（internal-term-leak-scan スキル Phase3・2026-07-12 実証。真因は「未追跡」
+#   ではなく「ignored なパス」）。--cached（追跡）に加え --others（未追跡。
+#   --exclude-standard を付けないため ignored も含む）を併用し、作業ツリー全体を
+#   対象にすることでこの盲点を塞ぐ。ベンダー/ビルド生成物・ロックファイルは pathspec
+#   で除外。-z / xargs -0 で空白・多バイト・特殊文字を含むパス名も安全に扱う。
+#   いずれかのファイルで本体が exit 1（検出）した場合、xargs が非0で返り CI を落とす。
+if [ "$1" = "--scan-repo" ]; then
+  shift
+  git ls-files -z --cached --others -- "${@:-.}" \
+    ':(exclude)node_modules/' ':(exclude)vendor/' ':(exclude)dist/' \
+    ':(exclude)*.lock' ':(exclude)package-lock.json' \
+    | sort -zu | xargs -0 -r bash "$0"
+  exit $?
+fi
+
 # 前処理: allowlist / blocklist からコメント行・空行・CR（CRLF対策）を除去して
 # 一時ファイルに展開する。CRLF混入でパターンが不一致になる事故の根本対策であり、
 # grep を1ファイルあたり1回に抑える性能対策でもある。
