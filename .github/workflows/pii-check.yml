@@ -14,5 +14,7 @@ jobs:
       - name: スキャナ自己診断（canary self-test）
         run: bash scripts/pii-check.sh --self-test
 
-      - name: 全Markdownファイル走査
-        run: git ls-files '*.md' | xargs -r bash scripts/pii-check.sh
+      - name: 全Markdownファイル走査（追跡+未追跡+ignoredパスを対象）
+        # git ls-files '*.md' 単独は追跡ファイルのみ列挙し、ignored/未追跡パスを
+        # 走査漏れする盲点があった。--scan-repo は作業ツリー全体を対象にこれを塞ぐ。
+        run: bash scripts/pii-check.sh --scan-repo '*.md'
